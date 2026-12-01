@@ -6,6 +6,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **cis-api** is a Spring Boot 3.5 REST API that reads from the `ifr_cis_spec` table in PostgreSQL 16 and provides data to the CIS source system.
 
+## Team
+
+- **담당자:** 윤세진 (sejin.yun@saltware.co.kr)
+- **소속:** 솔트웨어 Data & AI Platform Group → Data Platform팀 (팀장: 윤관희)
+
 ## Commands
 
 ```bash
